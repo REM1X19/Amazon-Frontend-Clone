@@ -1,0 +1,264 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border:border-box;
+}
+
+.navbar{
+    height: 60px;
+    background-color: #010101;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.nav-logo{
+    height:50px;
+    width: 100px;
+}
+
+.logo{
+    height:50px;
+    width: 100%;
+    margin-top:10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-image:url("../assets/images/amazon-logo.png");
+}
+
+.border{
+    border: 1.5px solid transparent;
+}
+
+.border:hover{
+    border: 1.5px solid white;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+.address1{
+    color:#CCCCCC;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.address2{
+    color:white;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.nav-search{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.nav-search:hover{
+    border:border-box;
+    border: 2px solid #febd69;
+    border-radius: 4px;
+}
+#category{
+    height: 45px;
+    width: 38px;
+    border: none;
+    background-color: #f3f3f3;  
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px; 
+    text-align: center;
+}
+#category :hover{
+    background-color: #e7e7e7;
+}
+
+#search-input{
+    font-size: 1rem;
+    height: 43px;
+    width: 700px;
+    border: none;
+    background-color: #FFFFFF;
+}
+
+#search-button{
+    height: 45px;
+    width: 45px;
+    border: none;
+    background-color: #febd69;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+.nav-account{
+    padding-right: 20px;
+}
+.account1{
+    color:#CCCCCC;
+    font-size: 14px;
+    margin-left: 20px;
+}
+.account2{
+    color:white;
+    font-size: 16px;
+    margin-left: 20px;
+    font-weight: 700;
+}
+.orders{
+    padding-right: 20px;
+}
+.cart{
+    height: 50px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+    margin-right: 5px;
+}
+.cart i{
+    font-size: 30px;
+    padding-left: 10px;
+}
+
+.panel{
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-color: #232f3e;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-content: flex-start;
+
+}
+.panel-all{
+    margin-left:20px;
+}
+.panel-ops{
+    width:1180px;
+    font-size: 14px;
+}
+.panel-ops p{
+    display:inline;
+    margin-left: 20px;
+}
+.hero-section{
+    color:white;
+    
+    height:500px;
+    display:flex;
+    justify-content: space-evenly;
+    padding-top:10px;
+}
+.hero-block1{
+    height:490px;
+    width:307px;
+    border-radius:5%;
+    background-image:url("../assets/images/kitchen.avif");
+    background-size: cover;
+    padding-left:15px ;
+    padding-top: 10px;
+    
+}
+.hero-block2{
+    height:490px;
+    width:307px;
+    border-radius:5%;
+    background-image:url("../assets/images/beauty.avif");
+    background-size: cover;
+    padding-left:15px ;
+    padding-top: 10px;
+
+}
+.hero-block3{
+    height:490px;
+    width:307px;
+    border-radius:5%;
+    background-image:url("../assets/images/tech.avif");
+    background-size: cover;
+    padding-left:15px ;
+    padding-top: 10px;
+}
+.hero-block4{
+    height:490px;
+    width:307px;
+    border-radius:5%;
+    background-image:url("../assets/images/discounts.avif");
+    background-size: cover;
+    color:black;
+    padding-left:15px ;
+    padding-top: 10px;
+}
+
+.hero-section2{
+    font-size: larger;
+    font-weight:900;
+    display:flex;
+    justify-content: space-evenly;
+}
+.box{
+    height:430px;
+    width: 307px;
+    margin-top:16px;
+    border-style: solid;
+    border-color: #010101;
+    border-width: 1px;
+    border-radius: 4%;
+    padding-left:15px ;
+    padding-top:10px;
+    padding-right: 15px;
+}
+.block{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+    color: #010101;
+}
+.box1{
+    height:135px ;
+    width:135px;
+    background-size:cover ;
+}
+.box2{
+    height:135px ;
+    width:135px;
+    background-size:cover ;
+}
+.box3{
+    height:135px ;
+    width:135px;
+    background-size:cover ;
+}
+.box4{
+    height:135px ;
+    width:135px;
+    background-size:cover ;
+}
+
+.nav-foot{
+    margin-top: 20px;
+    height:100px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #febd69;
+    padding-top: 15px;
+    flex-wrap: wrap;
+}
+ul{
+    height:50px;
+}
+ul a{
+    display:inline;
+    margin-right: 20px;
+    text-decoration: none;
+    color: black;
+}
+.nav-copy{
+    display:flex;
+    margin:0px;
+    padding:0px;
+}
